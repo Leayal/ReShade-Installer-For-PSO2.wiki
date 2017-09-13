@@ -18,6 +18,9 @@ It's fairly simple: You just need to delete ReShade's files.
 
 # Questions???
 
+## Why does ReShade hook WinSock module?
+ Refer to [this issue on ReShade's github repo](https://github.com/crosire/reshade/issues/24#issuecomment-325354237)
+
 ## Why ReShade doesn't listen my keyboard??? (Can't open ReShade Menu or take screenshot with ReShade or toggle on/off an effect)
  It may be because the hook file is not `d3d9.dll` (I don't know about `dxdi.dll`, but I don't think it will work well either, atleast it won't without a decent injector). If you have configured the shader profile and use want to apply ReShade only, `Wrapper Installation` or `Safe Installation` doesn't matter. Otherwise you **should** pick `wrapper installation` so that you can use ReShade's in-game menu to configure the profile. Take a look at **Side notes** below.
 
