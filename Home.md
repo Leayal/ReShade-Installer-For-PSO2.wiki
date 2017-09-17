@@ -37,11 +37,11 @@ It's fairly simple: You just need to delete ReShade's files.
    * Advantages:
      * It does not require internet access.
    * Disadvantages:
-     * It contains the shader effect packages within itself, which mean the shader effect files may be out-dated.
-     * It contains reshade's library too, which mean the hook file may be out-dated from time to time.
+     * It contains the shader effect packages within itself, which mean the shader effect files may be out-dated in the future.
+     * It contains reshade's library too, which mean the hook file may be out-dated in the future.
      * (I'll repack once in awhile if possible)
  * WebInstaller:
    * Advantages:
-     * It downloads the [reshade's shader effect files](https://github.com/crosire/reshade-shaders) and [the other files](https://github.com/Leayal/ReShade-Installer-For-PSO2/tree/master/Web-Installer-Files) from the internet.
+     * It downloads the [reshade's shader effect files](https://github.com/crosire/reshade-shaders) and [the other files](https://github.com/Leayal/ReShade-Installer-For-PSO2/tree/master/Web-Installer-Files) from the internet. Which means the shader effect files should be latest **at the time you use the WebInstaller**.
    * Disadvantages:
      * It requires internet access (and it should be a stable one).
