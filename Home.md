@@ -30,3 +30,18 @@ It's fairly simple: You just need to delete ReShade's files.
  - ReShade3 has dll entry point (this is the reason why `LoadLibrary` worked) while also having all the proxy DirectX and OpenGL api (This is the reason why the gameguard doesn't crash anymore if you put the .dll as `d3d9.dll`)
  
  This is just my vague guess. I don't confirm anything.
+
+## Any differences between `Installer` and `WebInstaller`???
+ Yes, it does.
+ * Installer:
+   * Advantages:
+     * It does not require internet access.
+   * Disadvantages:
+     * It contains the shader effect packages within itself, which mean the shader effect files may be out-dated.
+     * It contains reshade's library too, which mean the hook file may be out-dated from time to time.
+     * (I'll repack once in awhile if possible)
+ * WebInstaller:
+   * Advantages:
+     * It downloads the [reshade's shader effect files](https://github.com/crosire/reshade-shaders) and [the other files](https://github.com/Leayal/ReShade-Installer-For-PSO2/tree/master/Web-Installer-Files) from the internet.
+   * Disadvantages:
+     * It requires internet access (and it should be a stable one).
